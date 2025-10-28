@@ -19,14 +19,20 @@
   </div>
 
   <script>
-    const btn = document.getElementById('start-btn');
-    const video = document.getElementById('video');
+  const btn = document.getElementById('start-btn');
+  const video = document.getElementById('video');
 
-    btn.addEventListener('click', () => {
-      video.play();
-      btn.style.display = 'none';
-    });
-  </script>
+  btn.addEventListener('click', () => {
+    video.play();
+    btn.style.display = 'none';
+  });
+
+  // Khi video kết thúc → tự reload lại trang
+  video.addEventListener('ended', () => {
+    location.reload();
+  });
+</script>
+
 
 </body>
 </html>
