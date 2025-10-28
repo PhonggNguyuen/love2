@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Video Full Màn Hình</title>
+  <link rel="stylesheet" href="./stylse.css">
+</head>
+<body>
+
+  <div class="container">
+    <video id="video" playsinline>
+      <source src="./video.mp4" type="video/mp4">
+      Trình duyệt của bạn không hỗ trợ video.
+    </video>
+
+    <button id="start-btn">Bắt đầu</button>
+  </div>
+
+  <script>
+    const btn = document.getElementById('start-btn');
+    const video = document.getElementById('video');
+
+    btn.addEventListener('click', () => {
+      video.play();
+      btn.style.display = 'none';
+    });
+  </script>
+
+</body>
+</html>
